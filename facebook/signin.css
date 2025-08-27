@@ -1,0 +1,152 @@
+*{
+    font-family: sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* border: 1px solid; */
+}
+.wrapper{
+    background-color: #f2f4f7;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+.container{
+    gap: 7rem;
+    display:flex;
+    margin-top: 10rem;
+}
+.facebook-content p{
+    padding-left: 30px;
+    font-size: 28px;
+}
+.signin{
+    border: 1px solid transparent;
+    height: 400px;
+    background: white;
+    border-radius: 15px;
+    padding: 22px;
+    box-shadow: 0 0  5px;
+}
+.signin form{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    background: white;
+}
+.signin input{
+   padding: 10px 0px 10px 10px;
+   font-size: 20px;
+   border: 1px solid gray;
+    border-radius: 10px;
+}
+.login  {
+    padding: 10px 130px 10px ;
+    border-radius: 10px;
+    font-size:20px ;
+    background-color: #0866ff;
+    border: none;
+    color: white;
+    text-decoration: none;
+}
+.forgot {
+    color:#0866ff;
+    text-decoration: none;
+    margin-left: 70px;
+}
+.new{
+    border: 1px solid black;
+    width: 190px;
+    height: 50px;
+    padding: 20px 10px 20px 20px;
+    margin-left: 70px;
+    text-decoration: none;
+    background: #42b72a;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-weight: 00;
+}
+.celeb  p{
+    margin: 20px;
+}
+.forgot:hover a{
+    text-decoration: underline;
+}
+
+/* Tablet screens */
+@media (max-width: 900px) {
+  .container {
+    gap: 2rem;
+    margin-top: 5rem;
+    flex-direction: column;
+    align-items: center;
+  }
+  .facebook-content p {
+    font-size: 22px;
+    padding-left: 10px;
+    text-align: center;
+  }
+  .signin {
+    height: auto;
+    width: 80vw;
+    max-width: 400px;
+    padding: 18px;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+  .wrapper {
+    height: auto;
+    min-height: 100vh;
+    padding: 10px 0;
+  }
+  .container {
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+    align-items: center;
+  }
+  .facebook-content p {
+    font-size: 18px;
+    padding-left: 0;
+    text-align: center;
+  }
+  .signin {
+    width: 98vw;
+    max-width: 350px;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: none;
+  }
+  .signin input {
+    font-size: 16px;
+    padding: 8px;
+  }
+  .login {
+    padding: 10px 0;
+    font-size: 16px;
+    width: 100%;
+  }
+  .forgot, .new {
+    margin-left: 0;
+    width: 100%;
+    display: block;
+    text-align: center;
+    font-size: 15px;
+    padding: 10px 0;
+  }
+  .new {
+    height: auto;
+    padding: 10px 0;
+    margin-top: 10px;
+  }
+  .celeb p {
+    margin: 10px;
+    font-size: 13px;
+    text-align: center;
+  }
+}
